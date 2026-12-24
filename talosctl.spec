@@ -1,5 +1,5 @@
 Name:           talosctl
-Version: 1.14.9
+Version: 1.15.0
 Release: 1%{?dist}
 Summary:        CLI for Talos Linux
 License:        MPL-2.0
